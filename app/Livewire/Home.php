@@ -14,4 +14,13 @@ class Home extends Component
     {
         return view('livewire.home');
     }
+
+    public function login(): void{
+
+        $this->redirect('login', navigate:true);
+    }
+    public function register(): void{
+
+        $this->redirect('register', navigate:true);
+    }
 }
